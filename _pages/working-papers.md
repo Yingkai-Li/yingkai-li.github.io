@@ -6,7 +6,7 @@ author_profile: true
 
 * [Mechanism Design under Costly Signaling: the Value of Non-Coordination](https://arxiv.org/abs/2302.09168){:target="_blank"}  
 Yingkai Li, Xiaoyun Qiu.  
-Conditional Accepted at *Theoretical Economics*.
+Accepted at *Theoretical Economics*.
 
 * [Algorithmic Information Disclosure in Optimal Auctions](https://arxiv.org/abs/2403.08145){:target="_blank"}  
 Yang Cai, Yingkai Li, Jinzhao Wu.  
@@ -27,10 +27,10 @@ major revision at *Operations Research*.
 * [Screening for Choice Sets](https://arxiv.org/abs/2601.15580){:target="_blank"}  
 Tan Gan, Yingkai Li.
 
-* [Anonymous Pricing in Large Markets](https://arxiv.org/abs/2601.16488){:target="_blank"}  
+* [Coarse Price Discrimination](https://arxiv.org/abs/2611.29933){:target="_blank"}  
 Yaonan Jin, Yingkai Li.
 
-* [Artificial Currency and Separate Selling: A 3-Approximation for Consumer Surplus](https://arxiv.org/abs/2611.14509){:target="_blank"}  
+* [Artificial Currency and Separate Selling: A Constant Approximation for Consumer Surplus](https://arxiv.org/abs/2611.14509){:target="_blank"}  
 Yang Cai, Yingkai Li, Jinzhao Wu.  
 
 * [Going Public: Communication in Collective Decisions](https://arxiv.org/abs/2605.03621){:target="_blank"}  
