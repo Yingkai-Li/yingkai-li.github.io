@@ -24,6 +24,9 @@ major revision at *Management Science*.
 Jason Gaitonde, Yingkai Li, Bar Light, Brendan Lucier, Aleksandrs Slivkins.  
 major revision at *Operations Research*.
 
+* [Vertical Assignment with Costly Verification](https://arxiv.org/abs/2612.01204){:target="_blank"}  
+Gaoji Hu, Yingkai Li.
+
 * [Screening for Choice Sets](https://arxiv.org/abs/2601.15580){:target="_blank"}  
 Tan Gan, Yingkai Li.
 
