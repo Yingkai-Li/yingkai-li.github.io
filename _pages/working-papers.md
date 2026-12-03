@@ -51,7 +51,7 @@ Yingkai Li, Jonathan Libgober.
 * [Fair Team Contracts](https://arxiv.org/abs/2512.19388){:target="_blank"}  
 Matteo Castiglioni, Junjie Chen, Yingkai Li.
 
-* [Fair Contracts](https://arxiv.org/abs/2507.11214){:target="_blank"}  
+* [Algorithmic Fair Contracts](https://arxiv.org/abs/2507.11214){:target="_blank"}  
 Matteo Castiglioni, Junjie Chen, Yingkai Li.
 
 * [Selling to Non-linear Agents: A Demand-Based Auction](https://arxiv.org/abs/2003.00545){:target="_blank"}  
