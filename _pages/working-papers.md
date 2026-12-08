@@ -18,11 +18,11 @@ Revise and Resubmit at *American Economic Journal: Microeconomics*.
 
 * [Selling Data to an Agent with Endogenous Information](https://arxiv.org/abs/2103.05788){:target="_blank"}  
 Yingkai Li.  
-major revision at *Management Science*.
+minor revision at *Management Science*.
 
 * [Budget Pacing in Repeated Auctions: Regret and Efficiency without Convergence](https://arxiv.org/abs/2205.08674){:target="_blank"}  
 Jason Gaitonde, Yingkai Li, Bar Light, Brendan Lucier, Aleksandrs Slivkins.  
-major revision at *Operations Research*.
+minor revision at *Operations Research*.
 
 * [Vertical Assignment with Costly Verification](https://arxiv.org/abs/2612.01204){:target="_blank"}  
 Gaoji Hu, Yingkai Li.
