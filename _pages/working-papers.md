@@ -4,15 +4,11 @@ permalink: /working-papers/
 author_profile: true
 ---
 
-* [Mechanism Design under Costly Signaling: the Value of Non-Coordination](https://arxiv.org/abs/2302.09168){:target="_blank"}  
-Yingkai Li, Xiaoyun Qiu.  
-Accepted at *Theoretical Economics*.
-
 * [Algorithmic Information Disclosure in Optimal Auctions](https://arxiv.org/abs/2403.08145){:target="_blank"}  
 Yang Cai, Yingkai Li, Jinzhao Wu.  
 major revision at *Operations Research*.
 
-* [Learning and Communication Towards Unanimous Consent](https://arxiv.org/abs/2405.18521){:target="_blank"}  
+* [Learning and Communication Towards Mutual Agreement](https://arxiv.org/abs/2405.18521){:target="_blank"}  
 Yingkai Li, Boli Xu.  
 Revise and Resubmit at *American Economic Journal: Microeconomics*.
 
@@ -60,7 +56,7 @@ Yiding Feng, Jason Hartline, Yingkai Li.
 * [Three Tiers and Thresholds: Incentives in Private Market Investing](https://arxiv.org/abs/2512.19405){:target="_blank"}  
 Jussi Keppo, Yingkai Li.
 
-* [Mechanism Design with Endogenous Principal Learning](https://yingkai-li.github.io/files/drafts/principal_learning.pdf)  
+* [Mechanism Design with Endogenous Learning](https://yingkai-li.github.io/files/drafts/principal_learning.pdf)  
 Daniel Clark, Yingkai Li.  
 
 
