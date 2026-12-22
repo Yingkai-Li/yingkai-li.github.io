@@ -20,11 +20,17 @@ minor revision at *Management Science*.
 Jason Gaitonde, Yingkai Li, Bar Light, Brendan Lucier, Aleksandrs Slivkins.  
 minor revision at *Operations Research*.
 
-* [Vertical Assignment with Costly Verification](https://arxiv.org/abs/2612.01204){:target="_blank"}  
-Gaoji Hu, Yingkai Li.
-
 * [Screening for Choice Sets](https://arxiv.org/abs/2601.15580){:target="_blank"}  
 Tan Gan, Yingkai Li.
+
+* [AI Alignment: Incomplete Communication and Guardrail Design](https://arxiv.org/abs/2612.31995){:target="_blank"}  
+Tan Gan, Yingkai Li.
+
+* [Mechanism Design with Endogenous Learning](https://yingkai-li.github.io/files/drafts/principal_learning.pdf)  
+Daniel Clark, Yingkai Li.  
+
+* [Vertical Assignment with Costly Verification](https://arxiv.org/abs/2612.01204){:target="_blank"}  
+Gaoji Hu, Yingkai Li.
 
 * [Coarse Price Discrimination](https://arxiv.org/abs/2611.29933){:target="_blank"}  
 Yaonan Jin, Yingkai Li.
@@ -56,8 +62,6 @@ Yiding Feng, Jason Hartline, Yingkai Li.
 * [Three Tiers and Thresholds: Incentives in Private Market Investing](https://arxiv.org/abs/2512.19405){:target="_blank"}  
 Jussi Keppo, Yingkai Li.
 
-* [Mechanism Design with Endogenous Learning](https://yingkai-li.github.io/files/drafts/principal_learning.pdf)  
-Daniel Clark, Yingkai Li.  
 
 
 
