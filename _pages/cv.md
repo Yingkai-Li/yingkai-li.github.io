@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-[CV](https://yingkai-li.github.io/files/Yingkai_Li_CV.pdf), updated May 2026.
+[CV](https://yingkai-li.github.io/files/Yingkai_Li_CV.pdf), updated Dec 2026.
 
 <!-- Education
 ======
