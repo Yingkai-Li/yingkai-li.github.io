@@ -20,6 +20,9 @@ minor revision at *Management Science*.
 Jason Gaitonde, Yingkai Li, Bar Light, Brendan Lucier, Aleksandrs Slivkins.  
 minor revision at *Operations Research*.
 
+* [Artificial Scarcity](https://arxiv.org/abs/2612.47607){:target="_blank"}  
+Yingkai Li, Kai Hao Yang.
+
 * [Screening for Choice Sets](https://arxiv.org/abs/2601.15580){:target="_blank"}  
 Tan Gan, Yingkai Li.
 
